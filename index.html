@@ -3,9 +3,187 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Texzad Academy School</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    
+    <script src="js/script.js" defer></script>
+
 </head>
 <body>
-    
+
+    <!-- The header begins here -->
+    <header>
+
+        <nav class="navHolder">
+
+            <!-- The site logo holder -->
+            <a href="" class="navLogoHolder"><img src="./images/texzadlogolink.png" alt=""></a>
+            
+            <ul class="navLinks" id="navlinks">
+                <!-- close menu bar icon -->
+                <li><button id="close-sidebar-btn" onclick="closeSideBar()" aria-label="close sidebar" aria-expanded="false" aria-controls="navlinks">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="45px" height="50px" viewBox="0 0 32 32" fill="none">
+                        <path stroke="#535358" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.5 23.5l15-15M23.5 23.5l-15-15"/>
+                    </svg>
+                </button></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Check Result</a></li>
+                <li><a href="">Academic Calendar</a></li>
+                <li><a href="">Gallery</a></li>
+                <li><a href="">Blog</a></li>
+                <li><a href="">Contact Us</a></li>
+            </ul>
+
+            <!-- Open menu side bar -->
+            <button id="open-sidebar-btn" onclick="openSideBar()" aria-label="Open Sidebar">
+                <svg width="45px" height="50px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_429_11066)">
+                    <path d="M3 6.00092H21M3 12.0009H21M3 18.0009H21" stroke="#292929" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </g>
+                    <defs>
+                    <clipPath id="clip0_429_11066">
+                    <rect width="24" height="24" fill="white" transform="translate(0 0.000915527)"/>
+                    </clipPath>
+                    </defs>
+                </svg>
+            </button>
+
+        </nav>
+        
+        <div id="overlay" onclick="closeSideBar()" aria-hidden="true"></div>
+    </header>
+
+
+    <main>
+
+        <section class="hero" id="hero-section">
+            <img
+            src="images/texzad_hero.jpeg"
+            alt="Texzad Academy School Image - Oyigbo Rivers State"
+            fetchpriority="high"
+            class="hero-bg"
+            
+            >
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Welcome to Texzad Academy</h1>
+                <p>At Texzad we take learning seriously, because to produce future leaders starts now</p>
+                <div class="hero-cta">
+                    <a href="">Admission</a>
+                    <a href="">Check Result</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="adm-box">
+            <img src="images/schinterior.jpeg" alt="School Registration Form for Texzad Academy School - Oyigbo Afam Rivers State" class="adm-img">
+            <div class="adm-content">
+                <h2>Apply for Admission</h2>
+                <p>Texzad Academy Registration Form is Open! Register Now!</p>
+                <a href="">See More > </a>
+            </div>
+        </section>
+
+        <section class="sec-two">
+            <div class="secTwoContent">
+                <h2>Discover Our School</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus quis ullam, eius iste, sapiente repellendus ducimus officiis amet inventore quibusdam non voluptas aperiam iure ipsa nesciunt modi culpa quos distinctio.</p>
+                <a href="">Learn more >></a>
+            </div>
+            <img src="images/Chimac.jpg" alt="" class="secTwoImg">
+
+        </section>
+
+        <section class="sec-three">
+            <div class="hero-overlay"></div>
+            
+            <div class="hero-content">
+                <h2>Our Goals</h2>
+                <div class="line"></div>
+
+                <p class="stext">Here you can review statistics about our school</p>
+
+                <div class="stat-rows">
+                    <div class="stats">
+                        <p>0</p>
+                        <p>Certified Teachers</p>
+                    </div>
+                    <div class="stats">
+                        <p>0</p>
+                        <p>Students Enrolled</p>
+                    </div>
+                    <div class="stats">
+                        <p>0%</p>
+                        <p>Passing to University</p>
+                    </div>
+                    <div class="stats">
+                        <p>0%</p>
+                        <p>Satisfied Parents</p>
+                    </div>
+                </div>
+            </div>
+            
+
+        </section>
+
+
+        <section class="media-section">
+            <h2>Media</h2>
+            <div class="line"></div>
+            
+            <div class="media-tags">
+                <button class="active-media" id="all">All</button>
+                <button id="img">Image</button>
+                <button id="video">Video</button>
+                <button id="audio">Audio</button>
+            </div>
+
+            <div class="media-container">
+                <div class="media-item">
+                    <img src="images/schteacher.jpg" alt="" id="">
+
+                </div>
+                <div class="media-item">
+                    <img src="images/texzadbuilding1.jpg" alt="">
+
+                </div>
+                <div class="media-item">
+                    <video src="images/Chimac.jpg"></video>
+
+                </div>
+                <div class="media-item">
+
+                    <img src="images/bookapple2.jpg" alt="">
+                </div>
+                <div class="media-item">
+                    <img src="images/texzadbuilding3.jpg" alt="">
+
+                </div>
+                <div class="media-item">
+                    <img src="images/texzadbuilding2.jpg" alt="">
+
+                </div>
+            </div>
+
+            <div class="galleryDialogue" id="galleryDialogue" onclick="closeGalleryBox()">
+                <button id="closeGallery" onclick="closeGalleryBox()" aria-label="close Gallery" aria-expanded="false" aria-controls="">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="50px" height="50px" viewBox="0 0 32 32" fill="none">
+                        <path stroke="#535358" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.5 23.5l15-15M23.5 23.5l-15-15"/>
+                    </svg>
+                </button>
+                <img src="" alt="" id="previewImg">
+            </div>
+        </section>
+
+
+    </main>
+
+
+
 </body>
 </html>

@@ -1,0 +1,513 @@
+
+:root {
+  --text: #6b6375;
+  --text-h: #150d12;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --primary: #a9052c;
+  --primary-bg: rgb(170, 59, 255);
+  --primary-border: rgb(234, 64, 120);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow:
+  rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+  
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+  
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a{
+  color: inherit;
+  text-decoration: none;
+}
+/* 
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+} */
+
+body{
+  font-family: var(--sans);
+}
+
+.navHolder {
+  position: fixed;
+  width: 100%;
+  max-height: 10dvh;
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+  z-index: 4;
+}
+
+.navLogoHolder {
+  height: 10dvh;
+  position: relative;
+}
+
+.navLogoHolder > img {
+  width: 100%;
+  height: inherit;
+  padding: .2rem;
+  object-fit: cover;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+
+nav ul li a{
+  padding: 1rem 1rem;
+  font-weight: bold;
+  color: rgb(30, 29, 29);
+}
+
+nav ul li{
+  display: flex;
+}
+
+nav ul li a:hover{
+  border-bottom: .4rem solid var(--primary-border);
+  background-color: #edebef;
+}
+
+#close-sidebar-btn {
+  display: none;
+}
+
+#open-sidebar-btn {
+  display: none;
+}
+
+#overlay {
+  width: 100%;
+  inset: 0;
+  z-index: 8;
+  background: rgba(0, 0, 0, 0.5);
+  display: none;
+}
+
+
+/* Mobile Responsiveness - Navigation/Menu bar */
+
+@media (max-width: 768px) {
+  .navLogoHolder > img {
+    width: 60%;
+    object-fit: contain;
+  }
+  
+}
+
+@media (max-width: 1024px) {
+  .navLinks {
+    position: fixed;
+    right: -100rem;
+    top: 0;
+    height: 100vh;
+    width: min(15em, 100%);
+    flex-direction: column;
+    gap: .2em;
+    z-index: 10;
+    background-color: white;
+    border-left: 1.5px solid rgb(156, 150, 150);
+    transition: all 0.3s ease;
+  }
+
+  .navLinks li  {
+    width: 100%;
+    padding-left: .5em ;
+    text-align: left;
+  }
+
+  
+  nav ul li a{
+    width: 100%;
+    padding: .5rem;
+  }
+
+  nav ul li a:hover{
+    border-bottom: none;
+    background-color:transparent;
+    color: #aa3bff;
+  }
+
+  /* property to show nav menus */
+  .show {
+    margin-right: 0;
+  }
+
+
+  #open-sidebar-btn {
+    border: none;
+    background: none;
+    display: block;
+    padding: .5em;
+    cursor: pointer;
+  }
+
+  #close-sidebar-btn {
+    display: block;
+    text-align: left;
+    left: 0;
+    position: static;
+    border: none;
+    background: none;
+    cursor: pointer;
+  }
+
+  #overlay {
+    position: fixed;
+  }
+  
+}
+
+/* Hero section */
+
+.hero {
+  display: grid;
+  min-height: 75vh;
+  overflow: hidden;
+  width: 100%;
+}
+
+.hero > * {
+  grid-area: 1 / 1;
+}
+
+.hero-bg {
+  width: 100%;
+  height: 100%;
+  object-fit:cover;
+  object-position: center;
+}
+
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.hero-content {
+  max-width: 650px;
+  text-align: center;
+  place-self: center;
+  z-index: 1;
+  color: #ffffff;
+  padding: 1rem;
+}
+
+.hero-content h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: min(1.13rem, 5vw);
+  font-family: 'Courier New', Courier, monospace;
+  opacity: .9;
+  margin-bottom: 1.5rem;
+}
+
+.hero-cta a{
+  display: inline-flex;
+  background-color: var(--primary);
+  padding: .85rem 1.55rem;
+  border: none;
+  border-radius: 2rem;
+  font-size: clamp(1.1rem, 4vw, 1.1rem);
+  background: var(--primary);
+  font-weight: 800;
+}
+
+/* Next Section - Admission  */
+
+.adm-box {
+  max-width: 75%;
+  max-height: 10rem;
+  position: relative;
+  display: flex;
+  margin: -70px auto;
+  background-color: var(--primary-border);
+  border-top: inset 3px orangered;
+}
+
+.adm-img {
+  width: 30%;
+}
+.adm-img img{
+  object-fit: cover;
+}
+
+.adm-content {
+  width: 70%;
+  padding: 1.2rem 2rem;
+}
+
+.adm-content h2 {
+  margin-bottom: 1rem;
+  font-size: 1.225rem;
+  color: var(--text-h);
+}
+
+.adm-content p {
+  margin-bottom: 1rem;
+  font-weight: 400;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.adm-content a {
+  border: 1px solid white;
+  padding: .1rem .65rem;
+  font-size: .9rem;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .adm-img {
+    display: none;
+  }
+
+  .adm-content {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+.sec-two {
+  width: 75%;
+  margin: 10rem auto;
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.secTwoContent {
+  width: 70%;
+  color: var(--text);
+}
+
+.secTwoImg {
+  width: 20%;
+  height: 10%;
+  aspect-ratio: 1 / 1;
+  object-fit:cover;
+}
+
+.secTwoContent h2 {
+  margin-bottom: 1rem;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.secTwoContent p {
+  margin-bottom: 1rem;
+  line-height: 1.625rem;
+}
+
+.secTwoContent a {
+  color: var(--primary);
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .sec-two {
+    flex-direction: column-reverse;
+    gap: 1.125rem;
+  }
+
+  .secTwoImg {
+    width: 45%;
+    margin: 0 auto;
+  }
+  .secTwoContent {
+    width: 100%;
+
+  }
+  
+}
+
+/* Our Goals */
+
+
+.sec-three {
+  width: 100%;
+  display: grid;
+  max-height: 45vh;
+  background-image: url(../images/bookapple.jpeg);
+  background-position: right;
+  background-size: cover;
+  color: white;
+  overflow: hidden;
+}
+
+.sec-three > * {
+  grid-area: 1 / 1;
+}
+
+.sec-three > .hero-overlay {
+  background-color: rgba(170, 59, 255, 0.4);
+}
+
+.sec-three > .hero-content {
+  width: 100%;
+}
+.sec-three h2 {
+  margin: .6rem .3rem;
+  font-weight: 400;
+  text-shadow: 1px 2px 5px black;
+}
+
+.line {
+  max-width: 40px;
+  margin: 0 auto;
+  height: .1rem;
+  background-color: var(--primary-border);
+}
+
+.stext {
+  margin-top: 2rem;
+  margin-bottom: .9rem;
+  text-shadow: 5px 2px 5px black;
+  font-weight: 600;
+}
+
+.stat-rows {
+  width: 100%;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.stats {
+
+  p:nth-last-child(1) {
+    font-size: medium;
+    font-family: sans-serif;
+  }
+
+  p:nth-last-child(2) {
+    font-size: 2.5rem;
+    font-weight: lighter;
+    text-shadow: none;
+  }
+}
+
+@media (max-width: 768px) {
+  
+  .stext{
+    margin-top: 1rem auto;
+    margin-bottom: .2rem;
+  }
+}
+
+
+/* Media Section */
+
+.media-section {
+  margin-top: 3rem;
+}
+
+.media-section h2 {
+  text-align: center;
+  margin: .5rem auto;
+  color: var(--text);
+}
+
+.media-tags {
+  width: 100%;
+  text-align: center;
+  margin: 1.5rem auto;
+}
+.media-tags button {
+  padding: .4rem 1.3rem;
+  font-weight: bold;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.active-media {
+  border: .2rem solid var(--primary-bg);
+}
+
+.media-container {
+  display: flex;
+  width: 100%;
+  height: 250px;
+  scroll-snap-type: x mandatory;
+  overflow-x: auto;
+}
+
+.media-item {
+  position: relative;
+  flex: 1;
+  min-width: 160px;
+  height: 100%;
+  scroll-snap-align: start;
+  overflow: hidden;
+}
+
+.media-item::after {
+  content: "Click to open";
+  color: white;
+  font-weight: bold;
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  background-image: url(../icons/photo-camera-svgrepo-com.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.media-item img,
+.media-item video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.media-item:hover::after {
+  opacity: 1;
+}
+
+.galleryDialogue {
+  position: fixed;
+  display: none;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, .9);
+  z-index: 10;
+}
+
+.galleryDialogue button {
+  color: red;
+  position:static;
+  float: right;
+  padding: .3rem;
+  background-color:white;
+  cursor: pointer;
+  
+}
+
+.galleryDialogue img {
+  width: 100%;
+  height: 80%;
+  object-fit: contain;
+}
