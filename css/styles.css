@@ -216,10 +216,11 @@ nav ul li a:hover{
 }
 
 .hero-content p {
-  font-size: min(1.13rem, 5vw);
+  font-size: min(1.53rem, 5vw);
   font-family: 'Courier New', Courier, monospace;
   opacity: .9;
   margin-bottom: 1.5rem;
+  font-weight: 500;
 }
 
 .hero-cta a{
@@ -272,7 +273,7 @@ nav ul li a:hover{
 
 .adm-content a {
   border: 1px solid white;
-  padding: .1rem .65rem;
+  padding: .5rem .65rem;
   font-size: .9rem;
   font-weight: 600;
 }
@@ -330,7 +331,7 @@ nav ul li a:hover{
   }
 
   .secTwoImg {
-    width: 45%;
+    width: 90%;
     margin: 0 auto;
   }
   .secTwoContent {
