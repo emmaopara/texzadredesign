@@ -1,4 +1,3 @@
-
 :root {
   --text: #6b6375;
   --text-h: #150d12;
@@ -41,6 +40,7 @@ img {
 
 body{
   font-family: var(--sans);
+  background-color: rgb(252, 243, 232);
 }
 
 .navHolder {
@@ -50,7 +50,7 @@ body{
   display: flex;
   flex-flow: row;
   justify-content: space-between;
-  z-index: 4;
+  z-index: 9;
 }
 
 .navLogoHolder {
@@ -374,7 +374,7 @@ nav ul li a:hover{
 .line {
   max-width: 40px;
   margin: 0 auto;
-  height: .1rem;
+  height: .135rem;
   background-color: var(--primary-border);
 }
 
@@ -510,4 +510,223 @@ nav ul li a:hover{
   width: 100%;
   height: 80%;
   object-fit: contain;
+}
+
+
+/* Admission Process section */
+
+.sec-four {
+  width: 75%;
+  margin: 5rem auto;
+}
+
+.sec-four h2 {
+  text-align: center;
+  color: var(--text);
+  margin-bottom: .6rem;
+}
+
+.sec-four .line {
+  margin-bottom: 2.5rem;
+}
+
+.sec-four p {
+  text-align: center;
+  color: #201f20;
+}
+
+.adm-steps {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-top: 2rem;
+}
+.card {
+  flex: 1;
+  min-width: 30%;
+  background-color: white;
+  padding: 1rem;
+  border-radius: 5px;
+}
+.card h3{
+  text-align: center;
+  margin-bottom: 1rem;
+  color: var(--text);
+
+}
+.card p {
+  text-align: left;
+  color: rgb(42, 41, 41);
+  line-height: 1.35rem;
+}
+
+.card-a {
+  display:inline-block;
+  margin-top: 1rem;
+  padding: 3px 10px;
+  border: 2px solid var(--primary-bg);
+  color: var(--primary);
+}
+.card-a::after{
+  content: ">";
+  margin-left: 10px;
+}
+
+@media (max-width: 768px) {
+  .sec-four {
+    width: 100%;
+  }
+
+  .adm-steps {
+    flex-direction: column;
+    padding: 10px;
+  }
+  .card {
+    text-align: center;
+  }
+  .card-a {
+    padding: 10px;
+    font-size: 1..12rem;
+  }
+}
+
+/* Testimonials section */
+
+.footer-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-image: url(../images/prettyBuilding.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.testimonial {
+  width: 90%;
+  margin: 2rem auto;
+  color: whitesmoke;
+}
+
+.testimonial h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 8px black;
+}
+
+.testimonial .line {
+  margin-bottom: 1.7rem;
+  text-shadow: 2px 2px 8px black;
+}
+
+.test-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.quote {
+  display: block;
+  background-color: rgba(1, 12, 32, 0.744);
+  padding: 1rem;
+  border-radius: 6px;
+  max-width: 520px;
+  line-height: 1.7rem;
+  text-indent: 1.2rem;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-size: 1rem;
+  margin: 0 auto;
+  font-style: italic;
+
+}
+.quote span {
+  color: var(--primary-bg);
+  font-weight: bold;
+  display: flex;
+  margin-top: .7rem;
+}
+
+.quote span img {
+  max-width: 30px;
+  max-height: 30px;
+  border-radius: 100%;
+  overflow: hidden;
+  object-fit: fill;
+}
+
+.quote p::before,
+.quote p::after {
+  content: "\"";
+  font-size: 2rem;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: #f21c4e;
+}
+
+footer {
+  width: 90%;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  color: white;
+  margin: 2rem auto;
+}
+
+.f-groups {
+  text-align: left;
+  flex: 1;
+  background-color: rgba(1, 12, 32, 0.744);
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+.f-groups h3 {
+  margin-bottom: .5rem;
+  text-shadow: 2px 2px 8px black;
+}
+
+.f-groups .line {
+  margin: 0 0 1rem;
+}
+
+.f-groups p {
+  text-shadow: 2px 2px 8px black;
+  line-height: 1.7rem;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-size: 1rem;
+}
+
+.f-groups ul {
+  list-style: none;
+}
+
+.f-groups li {
+  display: flex;
+  margin-bottom: .7rem;
+  text-shadow: 2px 2px 8px black;
+  line-height: 1.7rem;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-size: 1rem;
+}
+
+.f-groups a {
+  text-decoration: underline;
+}
+.f-groups a:hover {
+  color: var(--primary-border);
+}
+
+.cp {
+  text-align: center;
+  margin: 1rem auto;
+  color: white;
+  text-shadow: 2px 2px 8px red;
+}
+
+@media (max-width: 768px) {
+  footer {
+    flex-direction: column;
+  }
+  
 }
