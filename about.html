@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Texzad Academy School</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    
+    <script src="js/script.js" defer></script>
+    <script src="https://kit.fontawesome.com/346f40ffbc.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+
+    <!-- The header begins here -->
+    <header>
+
+        <nav class="navHolder">
+
+            <!-- The site logo holder -->
+            <a href="" class="navLogoHolder"><img src="./images/texzadlogolink.png" alt=""></a>
+            
+            <ul class="navLinks" id="navlinks">
+                <!-- close menu bar icon -->
+                <li><button id="close-sidebar-btn" onclick="closeSideBar()" aria-label="close sidebar" aria-expanded="false" aria-controls="navlinks">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="45px" height="50px" viewBox="0 0 32 32" fill="none">
+                        <path stroke="#535358" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.5 23.5l15-15M23.5 23.5l-15-15"/>
+                    </svg>
+                </button></li>
+                <li><a href="/" >Home</a></li>
+                <li><a href="/about.html" class="active-menu">About</a></li>
+                <li><a href="">Check Result</a></li>
+                <li><a href="">Academic Calendar</a></li>
+                <li><a href="">Gallery</a></li>
+                <li><a href="">Blog</a></li>
+                <li><a href="">Contact Us</a></li>
+            </ul>
+
+            <!-- Open menu side bar -->
+            <button id="open-sidebar-btn" onclick="openSideBar()" aria-label="Open Sidebar">
+                <svg width="45px" height="50px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_429_11066)">
+                    <path d="M3 6.00092H21M3 12.0009H21M3 18.0009H21" stroke="#292929" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </g>
+                    <defs>
+                    <clipPath id="clip0_429_11066">
+                    <rect width="24" height="24" fill="white" transform="translate(0 0.000915527)"/>
+                    </clipPath>
+                    </defs>
+                </svg>
+            </button>
+
+        </nav>
+        
+        <div id="overlay" onclick="closeSideBar()" aria-hidden="true"></div>
+    </header>
+
+
+    <main>
+
+        <section class="hero-abt" id="hero-section">
+            
+            <div class="hero-content">
+                <h1>About Our School</h1>
+                <div class="line"></div>
+
+            </div>
+
+        </section>
+
+        <section class="p-welcome">
+            <img src="images/principal-sch.jpg" alt="">
+
+            <div class="p-text">
+                <h2>Principal's Welcome</h2>
+                <div class="line"></div>
+
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod ipsum non, perferendis sequi omnis harum debitis ex animi aliquam facilis sint fugit eius delectus unde ab odit expedita corporis vel? <br><br>
+
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum, beatae aut ipsa veritatis impedit in perspiciatis laudantium obcaecati, magni repudiandae sed accusantium voluptates atque autem? Aliquid neque ratione placeat perspiciatis.
+                </p>
+
+                <span>
+                    Mrs Joanna McQuin - Principal
+                </span>
+            </div>
+
+        </section>
+
+        <section class="p-mission">
+            <div class="pm1">
+                <h2>Mission</h2>
+                <div class="line"></div>
+
+                <p>
+                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Excepturi, tempore repellendus eius distinctio quo deleniti dolorum, officia eos ipsa accusantium quaerat sapiente at eveniet vel illum velit natus quia tenetur?
+
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fugit assumenda fugiat possimus eaque, facilis fuga mollitia esse perferendis amet iure ducimus itaque? Officia modi repellat libero, assumenda voluptatibus ea ab.
+                </p>
+            </div>
+        </section>
+
+
+        <section class="media-section">
+            <!-- <h2>Media</h2>
+            <div class="line"></div>
+            
+            <div class="media-tags">
+                <button class="active-media" id="all">All</button>
+                <button id="img">Image</button>
+                <button id="video">Video</button>
+                <button id="audio">Audio</button>
+            </div> -->
+
+            <div class="media-container">
+                <div class="media-item">
+                    <img src="images/schteacher.jpg" alt="" id="">
+
+                </div>
+                <div class="media-item">
+                    <img src="images/texzadbuilding1.jpg" alt="">
+
+                </div>
+                <div class="media-item">
+                    <video src="images/Chimac.jpg"></video>
+
+                </div>
+                <div class="media-item">
+
+                    <img src="images/bookapple2.jpg" alt="">
+                </div>
+                <div class="media-item">
+                    <img src="images/texzadbuilding3.jpg" alt="">
+
+                </div>
+                <div class="media-item">
+                    <img src="images/texzadbuilding2.jpg" alt="">
+
+                </div>
+            </div>
+
+            <div class="galleryDialogue" id="galleryDialogue" onclick="closeGalleryBox()">
+                <button id="closeGallery" onclick="closeGalleryBox()" aria-label="close Gallery" aria-expanded="false" aria-controls="">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="50px" height="50px" viewBox="0 0 32 32" fill="none">
+                        <path stroke="#535358" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.5 23.5l15-15M23.5 23.5l-15-15"/>
+                    </svg>
+                </button>
+                <img src="" alt="" id="previewImg">
+            </div>
+        </section>
+
+
+        <section class="cert">
+            <h2>Certifications</h2>
+            <div class="line"></div>
+
+            <div class="flex-certs">
+                <img src="images/cert1.jpg" alt="">
+                <img src="images/cert2.jpg" alt="">
+                <img src="images/cert1.jpg" alt="">
+            </div>
+
+
+        </section>
+
+        <section class="footer-section">
+            
+
+            <footer>
+
+                <div class="f-groups">
+                    <h3>Our School</h3>
+                    <div class="line"></div>
+
+                    <p>“Shaping minds, inspiring dreams, and nurturing futures. Where innovation meets tradition, and every student’s potential finds its purpose. 🌟📚”.</p>
+
+                    <div class="icons">
+                        <span><a href="https://www.instagram.com/texzadacademy/"><i class="fa-brands fa-instagram"></i></a></span>
+                        <span><a href="https://www.facebook.com/profile.php/?id=61571897621422" target="_blank"><i class="fa-brands fa-facebook"></i></a></span>
+                        <span><a href="https://wa.me/1234567890" target="_blank"><i class="fa-brands fa-whatsapp"></i></a></span>
+                        <span><a href="https://www.youtube.com" target="_blank"><i class="fa-brands fa-youtube"></i></a></span>
+                    </div>
+                </div>
+                <div class="f-groups">
+                    <h3>Resources</h3>
+                    <div class="line"></div>
+                    <ul>
+                        <li><a href="">careers</a></li>
+                        <li><a href="">Secondary school blog</a></li>
+                        <li><a href="">Inspiring Minds Centre</a></li>
+                        <li><a href="">Academic Calendar</a></li>
+                        <li><a href="">Our School's Policies</a></li>
+                    </ul>
+                </div>
+                <div class="f-groups">
+                    <h3>Contacts</h3>
+                    <div class="line"></div>
+                    <ul>
+                        <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" height="30px" width="30px" fill="#a9052c"><path d="M11.06,9.56Q11.5,9.13 11.5,8.5T11.06,7.44T10,7T8.94,7.44T8.5,8.5T8.94,9.56T10,10t1.06-0.44ZM10,16.02q2.48-2.23 3.74-4.1T15,8.56q0-2.19-1.43-3.63T10,3.5T6.43,4.94T5,8.56q0,1.48 1.26,3.35T10,16.02ZM10,18q-3.27-2.73-4.89-5.07T3.5,8.56q0-2.79 1.85-4.68T10,2q2.77,0 4.64,1.89T16.5,8.56q0,2.02-1.6,4.35T10,18Zm0-9.5Z"/></svg> No. 10 Chosen Road okoloma ndoki (afam) rivers state</li>
+                        <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" height="30px" width="30px" fill="#a9052c"><path d="M15.5,9.98q0-2.27-1.61-3.89T10,4.48V2.98q1.46,0 2.73,0.55t2.22,1.5t1.5,2.22T17,9.98H15.5Zm-3,0q0-1.04-0.73-1.77T10,7.48V5.98q1.67,0 2.83,1.17T14,9.98H12.5Zm3.4,7q-2.52-0.19-4.78-1.24T7.06,12.9T4.23,8.84T3,4.06Q2.96,3.63 3.26,3.3T4,2.98H6.83q0.35,0 0.61,0.22T7.79,3.75l0.5,2.23Q8.33,6.25 8.26,6.5T8.02,6.92L6,8.96q0.42,0.79 0.96,1.52t1.21,1.37q0.63,0.63 1.33,1.16T11,13.96l2.06-2q0.17-0.17 0.42-0.24T14,11.69l2.23,0.48q0.35,0.1 0.56,0.36T17,13.15v2.83q0,0.45-0.33,0.74T15.9,16.98ZM5.31,7.5L6.77,6.04L6.41,4.48H4.54q0.1,0.79 0.29,1.54T5.31,7.5Zm7.17,7.17q0.73,0.3 1.49,0.47t1.53,0.28V13.54l-1.56-0.33l-1.46,1.46ZM5.31,7.5Zm7.17,7.17Z"/></svg> +234 7038067238</li>
+                        <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" height="30px" width="30px" fill="#a9052c"><path d="M15.5,9.98q0-2.27-1.61-3.89T10,4.48V2.98q1.46,0 2.73,0.55t2.22,1.5t1.5,2.22T17,9.98H15.5Zm-3,0q0-1.04-0.73-1.77T10,7.48V5.98q1.67,0 2.83,1.17T14,9.98H12.5Zm3.4,7q-2.52-0.19-4.78-1.24T7.06,12.9T4.23,8.84T3,4.06Q2.96,3.63 3.26,3.3T4,2.98H6.83q0.35,0 0.61,0.22T7.79,3.75l0.5,2.23Q8.33,6.25 8.26,6.5T8.02,6.92L6,8.96q0.42,0.79 0.96,1.52t1.21,1.37q0.63,0.63 1.33,1.16T11,13.96l2.06-2q0.17-0.17 0.42-0.24T14,11.69l2.23,0.48q0.35,0.1 0.56,0.36T17,13.15v2.83q0,0.45-0.33,0.74T15.9,16.98ZM5.31,7.5L6.77,6.04L6.41,4.48H4.54q0.1,0.79 0.29,1.54T5.31,7.5Zm7.17,7.17q0.73,0.3 1.49,0.47t1.53,0.28V13.54l-1.56-0.33l-1.46,1.46ZM5.31,7.5Zm7.17,7.17Z"/></svg> +234 7038067238</li>
+                        <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#a9052c"><path d="M7,17q-0.82,0-1.41-0.59T5,15V5Q5,4.17 5.59,3.59T7,3H21q0.83,0 1.41,0.59T23,5V15q0,0.82-0.59,1.41T21,17H7Zm7-4.7L7,7.43V15H21V7.43L14,12.3Zm0-2.45L21,5H7l7,4.85ZM3,21q-0.82,0-1.41-0.59T1,19V6.5H3V19H19.5v2H3ZM21,7.35q0-0.7 0-1.17T21,5H7Q7,5.7 7,6.18T7,7.35V5H21V7.35Z"/></svg> info@texzadacademy.com</li>
+                    </ul>
+                </div>
+
+            </footer>
+
+            <div class="cp">Copyright 2025 &copy; Texzad Academy Afam. All rights reserved</div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+</body>
+</html>
