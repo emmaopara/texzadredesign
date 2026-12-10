@@ -621,6 +621,26 @@ nav ul li a:hover{
   text-shadow: 2px 2px 8px black;
 }
 
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin:1rem 0 1.5rem;
+
+
+  span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 100%;
+    background-color: var(--social-bg);
+    color: var(--primary);
+    font-size: 1.3rem;
+  }
+}
+
 .test-content {
   width: 100%;
   display: flex;
