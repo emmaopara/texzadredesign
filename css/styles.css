@@ -75,7 +75,8 @@ nav ul {
 nav ul li a{
   padding: 1rem 1rem;
   font-weight: bold;
-  color: rgb(30, 29, 29);
+  color: white;
+  text-shadow: 2px 2px 6px white;
 }
 
 nav ul li{
@@ -145,6 +146,7 @@ nav ul li a:hover{
   nav ul li a{
     width: 100%;
     padding: .5rem;
+    color: #150d12;
   }
   
   nav ul li a:hover{
@@ -579,10 +581,17 @@ nav ul li a:hover{
   padding: 3px 10px;
   border: 2px solid var(--primary-bg);
   color: var(--primary);
+  transition: color .42s ease;
 }
 .card-a::after{
   content: ">";
   margin-left: 10px;
+}
+
+.card-a:hover {
+  background-color: var(--primary);
+  color: wheat;
+  font-weight: 500;
 }
 
 @media (max-width: 768px) {
@@ -1049,3 +1058,183 @@ footer {
 }
   
 }
+
+/* Blog Section */
+
+.blog-section {
+  width: 85%;
+  margin: 4rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.blog-div {
+  width: 95%;
+  display: flex;
+  flex-direction: row;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.blog-div img {
+  width: 100px;
+  height: 130px;
+  object-fit: contain;
+}
+
+.blog-content {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  padding: 10px;
+}
+
+.blog-content h3 {
+  color: #191619;
+}
+.blog-content p {
+  line-break: loose;
+  line-height: 1.2rem;
+  color: var(--text);
+  margin-top: 1rem 0;
+}
+
+.blog-link {
+  margin-top: 5px;
+}
+
+.blog-link a {
+  margin-left: 10px;
+  color: #aa3bff;
+}
+.blog-link span {
+  color: var(--text);
+}
+
+@media (max-width: 768px) {
+  .blog-section {
+    width: 95%;
+  }
+
+  .blog-content h3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    line-clamp: 1;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+  }
+
+  .blog-content p {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+  }
+
+  .blog-link a {
+    display: block;
+    margin: 0px ;
+  }
+
+  .blog-div {
+    flex: 1;
+  }
+  
+}
+
+/* Academic/Admission Page section */
+
+.acad-section {
+  width: 80%;
+  margin: 4rem auto;
+}
+
+.acad-section2 {
+  width: 85%;
+  margin: 4rem auto;
+}
+
+.acad-section h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: var(--text);
+}
+
+.acad-section .line {
+  margin-bottom: 1rem;
+}
+
+.acad-info {
+  width: 100%;
+
+}
+
+.acad-info p:nth-child(1){
+  text-align: center;
+  font-size: 1.25rem;
+  margin: 2.5rem 0;
+  color: #6b6375;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  
+}
+
+.acad-info p:nth-child(2) {
+  font-size: clamp(2rem, 4vh, 3rem);
+  font-weight: bold;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: #6b6375;
+  margin-bottom: 25px;
+}
+
+.acad-info p:nth-child(3) {
+  font-size: medium;
+  color: var(--text);
+  font-weight: 400;
+  margin-bottom: 50px;
+}
+
+.acad-info table{
+  width: 100%;
+  border: 2px solid #6b6375;
+  border-collapse: collapse;
+  background-color: white;
+  color: #6b6375;
+  font-family:sans-serif;
+  text-transform: capitalize;
+}
+
+.acad-info table tbody {
+  font-size: small;
+}
+
+.acad-info table td,
+.acad-info table th {
+  border: 2px solid #6b6375;
+  padding: 10px;
+}
+
+.acad-info table th {
+  background-color: #a9052c;
+  color: white;
+  text-align: left;
+}
+
+.acad-section2 h2 {
+  color: var(--text);
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.acad-section2 .line {
+  margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+  .acad-section {
+    width: 95%;
+  }
+  
+}
+
