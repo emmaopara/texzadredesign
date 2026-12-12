@@ -23,9 +23,7 @@ function closeSideBar() {
     overlay.style.display = 'none'
 }
 
-// function closeGalleryBox() {
-//     galleryDiv.style.display = 'none'
-// }
+
 
 images.forEach(img => {
     img.addEventListener("click", () => {
@@ -34,7 +32,7 @@ images.forEach(img => {
     });
 });
 
-if (allBtn && imgBtn && videoBtn && audioBtn && mediaContainer) {
+if (closeGallery) {
 closeGallery.addEventListener("click", () => {
     galleryDiv.style.display = 'none'
 })
