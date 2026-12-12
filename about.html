@@ -3,13 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Texzad Academy School</title>
+    <title>About - Texzad Academy School</title>
 
     <link rel="stylesheet" href="css/styles.css">
 
     
-    <script src="js/script.js" defer></script>
+    <script src="/js/script.js" defer></script>
     <script src="https://kit.fontawesome.com/346f40ffbc.js" crossorigin="anonymous"></script>
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
 </head>
 <body>
@@ -33,7 +35,7 @@
                 <li><a href="./about.html" class="active-menu">About</a></li>
                 <li><a href="">Check Result</a></li>
                 <li><a href="./academic.html">Academic Calendar</a></li>
-                <li><a href="">Gallery</a></li>
+                <li><a href="./gallery.html">Gallery</a></li>
                 <li><a href="/blog.html">Blog</a></li>
                 <li><a href="./contact.html">Contact Us</a></li>
             </ul>
@@ -60,7 +62,7 @@
 
     <main>
 
-        <section class="hero-abt" id="hero-section">
+        <section class="hero-abt" id="hero-section" data-aos="zoom-in" data-aos-duration="1000">
             
             <div class="hero-content">
                 <h1>About Our School</h1>
@@ -71,9 +73,9 @@
         </section>
 
         <section class="p-welcome">
-            <img src="images/principal-sch.jpg" alt="">
+            <img src="images/principal-sch.jpg" alt="" data-aos="fade-left" data-aos-duration="1000">
 
-            <div class="p-text">
+            <div class="p-text" data-aos="fade-right" data-aos-duration="1000">
                 <h2>Principal's Welcome</h2>
                 <div class="line"></div>
 
@@ -90,7 +92,7 @@
 
         </section>
 
-        <section class="p-mission">
+        <section class="p-mission" data-aos="fade-up" data-aos-duration="1000">
             <div class="pm1">
                 <h2>Mission</h2>
                 <div class="line"></div>
@@ -104,7 +106,7 @@
         </section>
 
 
-        <section class="media-section">
+        <section class="media-section" data-aos="fade-up" data-aos-duration="1000">
             <!-- <h2>Media</h2>
             <div class="line"></div>
             
@@ -153,7 +155,7 @@
         </section>
 
 
-        <section class="cert">
+        <section class="cert" data-aos="zoom-in" data-aos-duration="1000">
             <h2>Certifications</h2>
             <div class="line"></div>
 
@@ -216,7 +218,16 @@
 
     </main>
 
+    <!-- Loading Effect -->
+    <div class="loader" id="load">
+        <img src="./images/texzadlogo.png" alt="">
+        <span>Loading...</span>
+    </div>
 
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
 
 </body>
 </html>

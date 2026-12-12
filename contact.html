@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Texzad Academy School - Contact Us</title>
+    <title>Contact Us - Texzad Academy School </title>
 
     <link rel="stylesheet" href="css/styles.css">
 
     
-    <script src="js/script.js" defer></script>
+    <script src="/js/script.js" defer></script>
     <script src="https://kit.fontawesome.com/346f40ffbc.js" crossorigin="anonymous"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
 </head>
 <body>
@@ -33,7 +34,7 @@
                 <li><a href="./about.html">About</a></li>
                 <li><a href="">Check Result</a></li>
                 <li><a href="./academic.html">Academic Calendar</a></li>
-                <li><a href="">Gallery</a></li>
+                <li><a href="./gallery.html">Gallery</a></li>
                 <li><a href="./blog.html">Blog</a></li>
                 <li><a href="./contact.html" class="active-menu">Contact Us</a></li>
             </ul>
@@ -60,7 +61,7 @@
 
     <main>
 
-        <section class="hero-abt" id="hero-section">
+        <section class="hero-abt" id="hero-section" data-aos="zoom-in" data-aos-duration="1000">
             
             <div class="hero-content">
                 <h1>Contact Us</h1>
@@ -70,14 +71,14 @@
 
         </section>
 
-        <section class="map-section">
+        <section class="map-section" data-aos="fade-up" data-aos-duration="1000">
             
             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4727.774906836586!2d7.244327048080412!3d4.84381917154794!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10683170531c943f%3A0xad2e70110395ded7!2sTexzad%20Academy!5e0!3m2!1sen!2sng!4v1796946713651!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
         </section>
 
         <section class="contact-section">
-            <div class="contact-form">
+            <div class="contact-form" data-aos="fade-left" data-aos-duration="1000">
                 <h2>Feedback Form</h2>
                 <div class="line"></div>
 
@@ -90,7 +91,7 @@
                 </form>
             </div>
 
-            <div class="contact-form">
+            <div class="contact-form" data-aos="fade-right" data-aos-duration="1000">
                 <h2>Contact Details</h2>
                 <div class="line"></div>
 
@@ -124,7 +125,6 @@
         </section>
 
         <section class="footer-section">
-            
 
             <footer>
 
@@ -174,6 +174,16 @@
     </main>
 
 
+    <!-- Loading Effect -->
+    <div class="loader" id="load">
+        <img src="./images/texzadlogo.png" alt="">
+        <span>Loading...</span>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
 
 </body>
 </html>

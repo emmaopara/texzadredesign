@@ -11,6 +11,8 @@ const videoBtn = document.getElementById('video')
 const audioBtn = document.getElementById('audio')
 const mediaContainer = document.querySelector('.media-container')
 
+const Loader = document.getElementById('load')
+
 function openSideBar() {
     navLink.style.right = '0'
     overlay.style.display = 'block'
@@ -32,7 +34,17 @@ images.forEach(img => {
     });
 });
 
+if (allBtn && imgBtn && videoBtn && audioBtn && mediaContainer) {
 closeGallery.addEventListener("click", () => {
     galleryDiv.style.display = 'none'
 })
+}
+
+
+// Loader initiator
+if (Loader) {
+    window.addEventListener("load", () => {
+        Loader.classList.add("hide");
+    });
+}
 

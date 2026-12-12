@@ -8,8 +8,9 @@
     <link rel="stylesheet" href="css/styles.css">
 
     
-    <script src="js/script.js" defer></script>
+    <script src="/js/script.js" defer></script>
     <script src="https://kit.fontawesome.com/346f40ffbc.js" crossorigin="anonymous"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
 </head>
 <body>
@@ -29,11 +30,11 @@
                         <path stroke="#535358" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.5 23.5l15-15M23.5 23.5l-15-15"/>
                     </svg>
                 </button></li>
-                <li><a href="index.html"  class="active-menu">Home</a></li>
+                <li><a href="./"  class="active-menu">Home</a></li>
                 <li><a href="./about.html">About</a></li>
                 <li><a href="">Check Result</a></li>
                 <li><a href="./academic.html">Academic Calendar</a></li>
-                <li><a href="">Gallery</a></li>
+                <li><a href="./gallery.html">Gallery</a></li>
                 <li><a href="./blog.html">Blog</a></li>
                 <li><a href="./contact.html">Contact Us</a></li>
             </ul>
@@ -60,7 +61,7 @@
 
     <main>
 
-        <section class="hero" id="hero-section">
+        <section class="hero" id="hero-section" data-aos="zoom-in" data-aos-duration="1000">
             <img
             src="images/texzad_hero.jpeg"
             alt="Texzad Academy School Image - Oyigbo Rivers State"
@@ -81,7 +82,7 @@
 
         </section>
 
-        <section class="adm-box">
+        <section class="adm-box" data-aos="fade-right" data-aos-duration="1000">
             <img src="images/schinterior.jpeg" alt="School Registration Form for Texzad Academy School - Oyigbo Afam Rivers State" class="adm-img">
             <div class="adm-content">
                 <h2>Apply for Admission</h2>
@@ -90,7 +91,7 @@
             </div>
         </section>
 
-        <section class="sec-two">
+        <section class="sec-two" data-aos="fade-left" data-aos-duration="1000">
             <div class="secTwoContent">
                 <h2>Discover Our School</h2>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus quis ullam, eius iste, sapiente repellendus ducimus officiis amet inventore quibusdam non voluptas aperiam iure ipsa nesciunt modi culpa quos distinctio.</p>
@@ -100,7 +101,7 @@
 
         </section>
 
-        <section class="sec-three">
+        <section class="sec-three" data-aos="zoom-in" data-aos-duration="1000">
             <div class="hero-overlay"></div>
             
             <div class="hero-content">
@@ -133,7 +134,7 @@
         </section>
 
 
-        <section class="media-section">
+        <section class="media-section" data-aos="fade-up" data-aos-duration="1000">
             <h2>Media</h2>
             <div class="line"></div>
             
@@ -172,7 +173,7 @@
             </div>
 
             <div class="galleryDialogue" id="galleryDialogue" onclick="closeGalleryBox()">
-                <button id="closeGallery" onclick="closeGalleryBox()" aria-label="close Gallery" aria-expanded="false" aria-controls="">
+                <button id="closeGallery" aria-label="close Gallery" aria-expanded="false" aria-controls="">
                     <svg xmlns="http://www.w3.org/2000/svg" width="50px" height="50px" viewBox="0 0 32 32" fill="none">
                         <path stroke="#535358" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.5 23.5l15-15M23.5 23.5l-15-15"/>
                     </svg>
@@ -182,7 +183,7 @@
         </section>
 
 
-        <section class="sec-four">
+        <section class="sec-four"  data-aos="fade-down" data-aos-duration="1000">
 
             <h2>Admission Process</h2>
             <div class="line"></div>
@@ -190,19 +191,19 @@
             <p>We are currently accepting for Nursery 1 to SS3 for the 2027/2028 academic year.</p>
 
             <div class="adm-steps">
-                <div class="card">
+                <div class="card" data-aos="fade-right" data-aos-duration="1000">
                     <h3>Request Info</h3>
                     <p>You will receive a confirmation email with login, password and instruction to complete our online application</p>
                     <a href="" class="card-a">Request info</a>
                 </div>
 
-                <div class="card">
+                <div class="card" data-aos="fade-left" data-aos-duration="1000">
                     <h3>Apply</h3>
                     <p>After October 1, you may login and complete your online application using the credentials emailed to you</p>
                     <a href="" class="card-a">Apply Online</a>
                 </div>
 
-                <div class="card">
+                <div class="card" data-aos="fade-right" data-aos-duration="1000">
                     <h3>Submit</h3>
                     <p>Enter payment information and $10,000 application fee. The form is submitted, you will receive a confirmation email.</p>
                     <a href="" class="card-a">Submit Form</a>
@@ -212,7 +213,7 @@
         </section>
 
         <section class="footer-section">
-            <div class="testimonial">
+            <div class="testimonial"  data-aos="fade-down" data-aos-duration="1000">
                 <h2>Alumni Testimonials</h2>
                 <div class="line"></div>
 
@@ -284,7 +285,17 @@
 
     </main>
 
+    <!-- Loading Effect -->
+    <div class="loader" id="load">
+        <img src="./images/texzadlogo.png" alt="">
+        <span>Loading...</span>
+    </div>
 
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
 
 </body>
 </html>

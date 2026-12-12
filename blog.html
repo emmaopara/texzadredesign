@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Texzad Academy School - Our Blogs</title>
+    <title>Our Blog - Texzad Academy School</title>
 
     <link rel="stylesheet" href="css/styles.css">
 
     
-    <script src="js/script.js" defer></script>
+    <script src="/js/script.js" defer></script>
     <script src="https://kit.fontawesome.com/346f40ffbc.js" crossorigin="anonymous"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
 </head>
 <body>
@@ -33,7 +34,7 @@
                 <li><a href="./about.html">About</a></li>
                 <li><a href="">Check Result</a></li>
                 <li><a href="./academic.html">Academic Calendar</a></li>
-                <li><a href="">Gallery</a></li>
+                <li><a href="./gallery.html">Gallery</a></li>
                 <li><a href="./blog.html" class="active-menu">Blog</a></li>
                 <li><a href="./contact.html">Contact Us</a></li>
             </ul>
@@ -60,7 +61,7 @@
 
     <main>
 
-        <section class="hero-abt" id="hero-section">
+        <section class="hero-abt" id="hero-section" data-aos="zoom-in" data-aos-duration="1000">
             
             <div class="hero-content">
                 <h1>Blog</h1>
@@ -71,7 +72,7 @@
         </section>
 
         <section class="blog-section">
-            <div class="blog-div">
+            <div class="blog-div" data-aos="fade-up" data-aos-duration="1000">
                 <img src="images/paintig.jpeg" alt="">
                 <div class="blog-content">
                     <h3>Drawing and Painting Lessons</h3>
@@ -79,12 +80,12 @@
 
                     <div class="blog-link">
                         <span>December 10, 2026</span>
-                        <a href="">Leave a comment</a>
+                        <a href="./blogpost.html">Read More</a>
                     </div>
                 </div>
             </div>
 
-            <div class="blog-div">
+            <div class="blog-div" data-aos="fade-up" data-aos-duration="1000">
                 <img src="images/schNews.jpeg" alt="">
                 <div class="blog-content">
                     <h3>Drawing and Painting Lessons</h3>
@@ -92,12 +93,12 @@
 
                     <div class="blog-link">
                         <span>December 10, 2026</span>
-                        <a href="">Leave a comment</a>
+                        <a href="./blogpost.html">Read More</a>
                     </div>
                 </div>
             </div>
 
-            <div class="blog-div">
+            <div class="blog-div" data-aos="fade-up" data-aos-duration="1000">
                 <img src="images/principal-sch.jpg" alt="">
                 <div class="blog-content">
                     <h3>Drawing and Painting Lessons</h3>
@@ -105,12 +106,12 @@
 
                     <div class="blog-link">
                         <span>December 10, 2026</span>
-                        <a href="">Leave a comment</a>
+                        <a href="./blogpost.html">Read More</a>
                     </div>
                 </div>
             </div>
 
-            <div class="blog-div">
+            <div class="blog-div" data-aos="fade-up" data-aos-duration="1000">
                 <img src="images/paintig.jpeg" alt="">
                 <div class="blog-content">
                     <h3>Drawing and Painting Lessons</h3>
@@ -118,12 +119,12 @@
 
                     <div class="blog-link">
                         <span>December 10, 2026</span>
-                        <a href="">Leave a comment</a>
+                        <a href="./blogpost.html">Read More</a>
                     </div>
                 </div>
             </div>
 
-            <div class="blog-div">
+            <div class="blog-div" data-aos="fade-up" data-aos-duration="1000">
                 <img src="images/principal-sch.jpg" alt="">
                 <div class="blog-content">
                     <h3>Drawing and Painting Lessons</h3>
@@ -131,12 +132,12 @@
 
                     <div class="blog-link">
                         <span>December 10, 2026</span>
-                        <a href="">Leave a comment</a>
+                        <a href="./blogpost.html">Read More</a>
                     </div>
                 </div>
             </div>
 
-            <div class="blog-div">
+            <div class="blog-div" data-aos="fade-up" data-aos-duration="1000">
                 <img src="images/paintig.jpeg" alt="">
                 <div class="blog-content">
                     <h3>Drawing and Painting Lessons</h3>
@@ -144,7 +145,7 @@
 
                     <div class="blog-link">
                         <span>December 10, 2026</span>
-                        <a href="">Leave a comment</a>
+                        <a href="./blogpost.html">Read More</a>
                     </div>
                 </div>
             </div>
@@ -152,7 +153,6 @@
         </section>
 
         <section class="footer-section">
-            
 
             <footer>
 
@@ -199,6 +199,17 @@
 
 
     </main>
+
+    <!-- Loading Effect -->
+    <div class="loader" id="load">
+        <img src="./images/texzadlogo.png" alt="">
+        <span>Loading...</span>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
 
 
 
